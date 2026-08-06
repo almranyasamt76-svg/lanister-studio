@@ -5,98 +5,216 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Carte Connectée - Lanister Studioo</title>
+    <title>Carte Connectée - Lanister Studio</title>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-
+            background: white;
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            min-height: 100vh;
         }
+
 
         .card {
-            width: 440px;
+
+            width: min(440px, 100%);
+            background: white;
             text-align: center;
             padding: 35px 25px;
-            border-radius: 20px;
+            border-radius: 25px;
+
+
         }
 
+
         .profile {
+
             width: 150px;
             height: 150px;
             border-radius: 50%;
+
             object-fit: cover;
             object-position: center top;
+
             margin-bottom: 15px;
+
         }
+
 
         h1 {
+
             margin: 10px 0 5px;
+            font-size: 28px;
+
         }
 
-        p {
-            color: #d8bd8d;
-            margin-bottom: 25px;
+
+        .profession {
+
+            color: #8c6b3f;
+            font-weight: 600;
+            margin-bottom: 10px;
+
         }
+
+
+        .description {
+
+            color: #666;
+            font-size: 15px;
+            margin-bottom: 25px;
+
+        }
+
+
 
         .buttons {
+
             display: flex;
             flex-direction: column;
             gap: 15px;
+
         }
 
 
-        .btn {
-            padding: 15px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            text-align: center;
-        }
 
         .btn {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-direction: row-reverse;
+
             padding: 15px 20px;
+
+            border-radius: 12px;
+
+            text-decoration: none;
+
+            font-weight: 600;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            color: black;
+
+            border: 2px solid #ddd;
+
+            transition: .3s;
+
         }
+
+
+        .btn:hover {
+
+            transform: translateY(-3px);
+
+        }
+
+
 
         .btn i {
-            font-size: 1.1rem;
+
+            font-size: 20px;
+
         }
+
 
 
         /* WhatsApp */
+
         .btn-whatsapp {
-            border: 2px solid black;
-            color: black;
+
+            background: #25D366;
+            color: white;
+            border: none;
+
         }
 
 
-        /* Appeler */
+
+        /* Appel */
+
         .btn-call {
-            border: 2px solid black;
-            color: black;
+
+            background: #111;
+            color:white;
+            border:none;
+
         }
+
 
 
         /* Localisation */
+
         .btn-location {
-            color: black;
-            border: 2px solid black;
+
+            background:#f5f5f5;
+
         }
+
 
 
         /* Email */
+
         .btn-email {
-            color: black;
-            border: 2px solid black;
+
+            background:#f5f5f5;
+
         }
+
+
+
+        /* Contact */
+
+        .btn-contact {
+
+            background:#d8bd8d;
+
+            border:none;
+
+        }
+
+
+
+        .info {
+
+            margin-top:25px;
+
+            padding:15px;
+
+            background:#fafafa;
+
+            border-radius:15px;
+
+            font-size:14px;
+
+            color:#555;
+
+        }
+
+
+
+        footer {
+
+            margin-top:25px;
+
+            font-size:13px;
+
+            color:#999;
+
+        }
+
+
+
     </style>
 
 </head>
@@ -105,54 +223,114 @@
 <body>
 
 
-    <div class="card">
+<div class="card">
 
 
-        <img src="img/doctor.png" class="profile">
+    <img src="img/doctor.png" class="profile">
 
 
-        <h1>Dr. Ahmed Benali</h1>
-
-        <p>Médecin Généraliste - Marrakech</p>
+    <h1>Dr. Ahmed Benali</h1>
 
 
-
-        <div class="buttons">
-
-
-            <a href="tel:+212771686786" class="btn btn-call" target="_blank">
-                <i class="fa-solid fa-phone"></i>
-                Appeler
-            </a>
+    <div class="profession">
+        Médecin Généraliste - Marrakech
+    </div>
 
 
-            <a href="https://wa.me/212771686786" class="btn btn-whatsapp" target="_blank">
-                <i class="fa-solid fa-comment"></i>
-                WhatsApp
-            </a>
+    <p class="description">
 
+        Cabinet médical spécialisé dans le suivi
+        personnalisé des patients.
 
-            <a href="https://maps.google.com" class="btn btn-location" target="_blank">
-                <i class="fa-solid fa-location-dot"></i>
-                Localisation
-            </a>
-
-
-            <a href="almranyasamt76@gmail.com" class="btn btn-email" target="_blank">
-                <i class="fa-solid fa-envelope"></i>
-                Email
-            </a>
+    </p>
 
 
 
 
+    <div class="buttons">
 
 
 
-        </div>
+        <a href="https://wa.me/212771686786" 
+        class="btn btn-whatsapp" target="_blank">
+
+        
+        WhatsApp
+        <i class="fa-brands fa-whatsapp"></i>
+
+        </a>
+
+
+
+
+        <a href="tel:+212771686786" 
+        class="btn btn-call">
+
+        
+        Appeler
+        <i class="fa-solid fa-phone"></i>
+
+        </a>
+
+
+
+
+        <a href="https://maps.app.goo.gl/M5iJRtG6KdDxaiSNA" 
+        class="btn btn-location" target="_blank" style="background-color: darkred; color: white;">
+
+        
+        Localisation
+        <i class="fa-solid fa-location-dot"></i>
+
+        </a>
+
+
+
+
+
+
+
+
+
+
+
+        <a href="mailto:almranyasamt@gmail.com" 
+        class="btn btn-email">
+
+        
+        Email
+        <i class="fa-solid fa-envelope"></i>
+
+        </a>
+
+
 
 
     </div>
+
+
+
+
+    <div class="info">
+
+        🕒 Horaires : Lundi - Samedi<br>
+        09:00 - 18:00
+
+    </div>
+
+
+
+
+    <footer>
+
+        Créé par Lanister Studio
+
+    </footer>
+
+
+
+</div>
+
 
 
 </body>
