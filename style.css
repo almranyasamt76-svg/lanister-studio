@@ -466,139 +466,171 @@
   /* ============================================================
      NOS PACKS / PRICING
      ============================================================ */
-  .pricing-grid{
-    display:grid;
-    grid-template-columns:repeat(2, 1fr);
-    justify-content: center;
-    gap:36px;
-    align-items:stretch;
-  }
-  .pricing-card:last-child{
-  grid-column: 1 / 3;
-  justify-self: center;
-  max-width: 500px; 
-  width: 100%;
+  /* ============================================================
+   NOS PACKS / PRICING
+   ============================================================ */
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px;
+  align-items: stretch;
 }
-  .pricing-card{
-    position:relative;
-    display:flex;
-    flex-direction:column;
-    background:var(--dark-2);
-    border:1px solid var(--line-on-dark);
-    border-radius:6px;
-    padding:48px 40px 40px;
-  }
-  
-  .pricing-card-featured{
-    background:linear-gradient(165deg, var(--dark-2) 0%, var(--dark-3) 100%);
-    border:1px solid var(--gold);
+
+.pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--dark-2);
+  border: 1px solid var(--line-on-dark);
+  border-radius: 6px;
+  padding: 48px 40px 40px;
+}
+
+.pricing-card-featured {
+  background: linear-gradient(
+    165deg,
+    var(--dark-2) 0%,
+    var(--dark-3) 100%
+  );
+  border: 1px solid var(--gold);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold);
+  color: var(--dark-1);
+  font-size: .66rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 9px 20px;
+  border-radius: 20px;
+  white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(182,144,93,0.35);
+}
+
+.pricing-head {
+  margin-bottom: 32px;
+}
+
+.pricing-head h3 {
+  font-size: 1.45rem;
+  font-weight: 400;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+.pricing-desc {
+  font-size: .9rem;
+  line-height: 1.6;
+  color: var(--text-light-muted);
+}
+
+.pricing-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 36px;
+  flex-grow: 1;
+}
+
+.pricing-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: .92rem;
+  line-height: 1.55;
+  color: var(--text-light-muted);
+}
+
+.check-icon {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--gold);
+}
+
+.pricing-card-featured .check-icon {
+  color: var(--gold-soft);
+}
+
+.pricing-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line-on-dark);
+  margin-top: auto;
+}
+
+.pricing-cta {
+  width: auto;
+}
+
+.pricing-price {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.price-value {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--gold-soft);
+}
+
+.price-currency {
+  font-size: .95rem;
+  letter-spacing: .04em;
+  color: var(--text-light-muted);
+}
+
+.pricing-price-featured .price-value {
+  color: var(--gold);
+  font-size: 2.9rem;
+}
+
+.pricing-price-featured .price-currency {
+  color: var(--gold-soft);
+}
+
+/* TABLET / MOBILE */
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
   }
 
-  .pricing-badge{
-    position:absolute;
-    top:-15px; left:50%;
-    transform:translateX(-50%);
-    background:var(--gold);
-    color:var(--dark-1);
-    font-size:.66rem;
-    font-weight:600;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    padding:9px 20px;
-    border-radius:20px;
-    white-space:nowrap;
-    box-shadow:0 8px 22px rgba(182,144,93,0.35);
+  .pricing-card-featured:hover {
+    transform: translateY(-4px);
   }
-  .pricing-head{ margin-bottom:32px; }
-  .pricing-head h3{
-    font-size:1.45rem;
-    font-weight:400;
-    color:var(--text-light);
-    margin-bottom:10px;
-  }
-  .pricing-desc{
-    font-size:.9rem;
-    line-height:1.6;
-    color:var(--text-light-muted);
-  }
-  .pricing-features{
-    list-style:none;
-    display:flex;
-    flex-direction:column;
-    gap:16px;
-    margin-bottom:36px;
-    flex-grow:1;
-  }
-  .pricing-features li{
-    display:flex;
-    align-items:flex-start;
-    gap:12px;
-    font-size:.92rem;
-    line-height:1.55;
-    color:var(--text-light-muted);
-  }
-  .check-icon{
-    width:19px; height:19px;
-    flex-shrink:0;
-    margin-top:1px;
-    color:var(--gold);
-  }
-  .pricing-card-featured .check-icon{ color:var(--gold-soft); }
-  .pricing-footer{
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:22px;
-    padding-top:30px;
-    border-top:1px solid var(--line-on-dark);
-    margin-top:auto;
-  }
-  .pricing-cta{ width:auto; }
-  .pricing-price{
-    display:flex;
-    align-items:baseline;
-    gap:7px;
-  }
-  .price-value{
-    font-family:'Fraunces',serif;
-    font-weight:400;
-    font-size:2.6rem;
-    line-height:1;
-    color:var(--gold-soft);
-  }
-  .price-currency{
-    font-size:.95rem;
-    letter-spacing:.04em;
-    color:var(--text-light-muted);
-  }
-  .pricing-price-featured .price-value{
-    color:var(--gold);
-    font-size:2.9rem;
-  }
-  .pricing-price-featured .price-currency{ color:var(--gold-soft); }
+}
 
-  @media(max-width:900px){
-    .pricing-grid{ grid-template-columns:1fr; gap:44px; }
-    .pricing-card-featured:hover{ transform:translateY(-4px);}
-    .pricing-grid{
-    grid-template-columns:1fr;
-    gap:44px;
+@media (max-width: 640px) {
+  .pricing-card {
+    padding: 44px 26px 34px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-footer {
+    align-items: center;
+    text-align: center;
   }
 
-  .pricing-card:last-child{
-    grid-column:auto;
-    justify-self:stretch;
-    max-width:100%;
+  .pricing-cta.btn {
+    width: 100%;
   }
-
-  }
-  @media(max-width:640px){
-    .pricing-card{ padding:44px 26px 34px; }
-  }
-  @media(max-width:768px){
-    .pricing-footer{ align-items:center; text-align:center; }
-    .pricing-cta.btn{ width:100%; }
-  }
+}
 
   /* ============================================================
      CONTACT
